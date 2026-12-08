@@ -130,7 +130,7 @@ CF_API_TOKEN=xxxxx node scripts/deploy-cli.mjs --zone=yourdomain.com --subdomain
 
 ## 贡献
 
-欢迎提 issue 讨论问题，或直接开 PR。环境要求与本地开发步骤见 [CONTRIBUTING.md](CONTRIBUTING.md)；提交 PR 前请先阅读该文档，参与即视为同意 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
+已有功能出现 Bug 请提 Issue；新增功能请自行实现后提交 PR，由维护者审查。环境要求与本地开发步骤见 [CONTRIBUTING.md](CONTRIBUTING.md)；提交 PR 前请先阅读该文档，参与即视为同意 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
 
 ## 致谢上游
 
