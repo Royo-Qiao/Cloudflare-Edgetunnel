@@ -1,5 +1,11 @@
 # Contributing to Cloudflare-Edgetunnel
 
+## Bug reports and new features
+
+If an existing feature behaves incorrectly, open a GitHub issue with the version, steps to reproduce, and expected and actual results. The maintainer triages reports and uses the maintainer's own AI token budget to fix confirmed bugs. You do not need to provide credentials.
+
+For a new feature, submit your implementation as a pull request. Describe the use case and how you tested it. The maintainer reviews the change and decides whether to merge it. For security-sensitive reports, follow [SECURITY.md](SECURITY.md).
+
 Thanks for taking the time to contribute! :sparkles:
 
 ## Development Setup
